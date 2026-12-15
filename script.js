@@ -35,16 +35,19 @@ function trackPackage() {
             ]
         },
 
-        "SK-1810": {
-            customerName: "Denny Bagshaw",
-            finalStatus: "ON HOLD",
-            statusNote: "Your package is currently on hold",
+        "SK-7188": {
+            customerName: "Maicol Bautista",
+            finalStatus: "ON TRANSIT",
+            statusNote: "Package Description: USD Currency
+Declared Value: $200,000
+Gross Weight: 4.0 kg
+Destination: Arandas, Jalisco, Mexico. ",
             steps: [
-                { type: "FROM", location: "Henry McCabe", date: "29/10/26 14:39 PM", progress: "completed" },
-                { type: "WE HAVE YOUR PACKAGE", location: "437 E Cornell Ave, Fresno, CA 93704", date: "29/10/26 15:05 PM", progress: "completed" },
-                { type: "ON THE WAY", location: "At destination sort facility", date: "30/10/26 10:00 AM", progress: "completed" },
-                { type: "OUT FOR DELIVERY", location: "Shipment is out for delivery", date: "30/10/26 17:00 PM", progress: "current" }, 
-                { type: "TO", location: "9817 East 6th ave, 512 Spokane valley 99206", date: "Schedule delivery date<br>27/07/26 02:00 PM", extra: "", progress: "incomplete" }
+                { type: "FROM", location: "Jenny Lisa Johnson", date: "12/15/26 08:25 AM", progress: "completed" },
+                { type: "WE HAVE YOUR PACKAGE", location: "San Diego, CA 92101 United States of America", date: "12/15/26 08:25 AM", progress: "current" },
+                { type: "ON THE WAY", location: "Port of Entry", date: "12/16/26 09:00 AM", progress: "incomplete" },
+                { type: "OUT FOR DELIVERY", location: "Arandas, Jalisco 47180 Mexico", date: "12/17/26 14:30 PM", progress: "incomplete" }, 
+                { type: "TO", location: "Full Name: Maicol Bautista, Address: Arandas, Jalisco 47180 Mexico", date: "Schedule delivery date<br>12/18/26 11:00 AM", extra: "", progress: "incomplete" }
             ]
         },
 
