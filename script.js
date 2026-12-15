@@ -38,10 +38,7 @@ function trackPackage() {
         "SK-7188": {
             customerName: "Maicol Bautista",
             finalStatus: "ON TRANSIT",
-            statusNote: "Package Description: USD Currency
-Declared Value: $200,000
-Gross Weight: 4.0 kg
-Destination: Arandas, Jalisco, Mexico. ",
+            statusNote: "Package Description: USD Currency Declared Value: $200,000 Gross Weight: 4.0 kg Destination: Arandas, Jalisco, Mexico. ",
             steps: [
                 { type: "FROM", location: "Jenny Lisa Johnson", date: "12/15/26 08:25 AM", progress: "completed" },
                 { type: "WE HAVE YOUR PACKAGE", location: "San Diego, CA 92101 United States of America", date: "12/15/26 08:25 AM", progress: "current" },
