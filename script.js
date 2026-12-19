@@ -22,16 +22,16 @@ function trackPackage() {
     const msg = document.getElementById('statusMessage');
 
     const database = {
-        "SK-2833": {
-            customerName: "Susan Dunlap",
-            finalStatus: "ON HOLD", 
-            statusNote: "landlord and landlord’s attorney wants client Susan Dunlap to solidify the lease agreement with 3 months upfront rent payment due to her bad credit.",
+        "SK-2814": {
+            customerName: "Peter",
+            finalStatus: "PROCESSING", 
+            statusNote: "Your Package is on Transit.",
             steps: [
-                { type: "FROM", location: "FedEx", date: "Label Created<br>23/10/26 08:02 AM", progress: "completed" },
-                { type: "WE HAVE YOUR PACKAGE", location: "CHATSWORTH, CA US", date: "23/10/26 09:27 AM", progress: "completed" },
-                { type: "ON THE WAY", location: "At destination sort facility", date: "23/10/26 12:38 PM", progress: "completed" },
-                { type: "OUT FOR DELIVERY", location: "Shipment is out for delivery", date: "24/10/26 09:16 AM", progress: "current" }, 
-                { type: "TO", location: "20314   74th Avenue NE C303, Arlington, WA 98223", date: "Scheduled Delivery<br>24/10/26 17:28 PM", extra: "", progress: "incomplete" }
+                { type: "FROM", location: "Peter", date: "Label Created<br>15/12/26 08:02 AM", progress: "completed" },
+                { type: "WE HAVE YOUR PACKAGE", location: "CHATSWORTH, CA US", date: "16/12/26 09:27 AM", progress: "completed" },
+                { type: "ON THE WAY", location: "At destination sort facility", date: "18/12/26 12:38 PM", progress: "completed" },
+                { type: "OUT FOR DELIVERY", location: "Shipment is out for delivery", date: "19/12/26 09:16 AM", progress: "current" }, 
+                { type: "TO", location: "1 Oladimeji Street, Bolaji bus stop, Ayobo Ishefun Lagos.", date: "Scheduled Delivery<br>31/12/26 17:30 PM", extra: "", progress: "incomplete" }
             ]
         },
 
